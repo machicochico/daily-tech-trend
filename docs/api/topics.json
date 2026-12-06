@@ -1,7 +1,647 @@
 {
-  "generated_at": "2026-12-05T21:23:53+00:00",
+  "generated_at": "2026-12-06T21:21:30+00:00",
   "count": 100,
   "items": [
+    {
+      "id": 56469,
+      "title": "安価なHIV予防薬がアフリカに届くことで数百万人に期待",
+      "category": "news",
+      "importance": 80,
+      "summary": "Lenacapavirは年に2回の注射でHIV感染をほぼ100％予防する。",
+      "updated_at": "2026-12-06T21:12:14.135964+00:00"
+    },
+    {
+      "id": 56470,
+      "title": "エジプト当局、31人死亡のタンカー事故で運転手を逮捕",
+      "category": "news",
+      "importance": 80,
+      "summary": "エジプト当局は、タンカー事故で31人が死亡した件で運転手を逮捕し、運転手は速度超過と燃料タンクを接触させたことを自白した。",
+      "updated_at": "2026-12-06T21:12:04.198032+00:00"
+    },
+    {
+      "id": 56467,
+      "title": "デュラン・デュランのギタリスト、アンディ・テイラーが65歳で死去し追悼",
+      "category": "news",
+      "importance": 70,
+      "summary": "アンディ・テイラーが65歳で死去した。",
+      "updated_at": "2026-12-06T21:11:53.851217+00:00"
+    },
+    {
+      "id": 56472,
+      "title": "米国の妊娠中の受刑者、診察後に刑務所の車両で逃走",
+      "category": "news",
+      "importance": 80,
+      "summary": "妊娠中の受刑者が医療検査後に刑務所の車両で逃走した。",
+      "updated_at": "2026-12-06T21:11:43.059865+00:00"
+    },
+    {
+      "id": 56473,
+      "title": "ジェラール・ドパルデュー、2018年に女優強姦容疑で裁判を受ける、法廷規則",
+      "category": "news",
+      "importance": 70,
+      "summary": "パリの控訴裁判所が、ジェラール・ドパルデューを2018年に起きたシャルロット・アルヌールへの強姦容疑で裁判にかけると判断した。",
+      "updated_at": "2026-12-06T21:11:32.306155+00:00"
+    },
+    {
+      "id": 56474,
+      "title": "最大7,000トンを積んだディーゼルタンカーがイビサ近郊で転覆、1人死亡",
+      "category": "news",
+      "importance": 70,
+      "summary": "最大7,000トンのディーゼルタンカーがイビサ近郊で転覆し、1人が死亡した。",
+      "updated_at": "2026-12-06T21:11:19.939941+00:00"
+    },
+    {
+      "id": 56466,
+      "title": "バンコクの製油所爆発で9人負傷、3人重体",
+      "category": "news",
+      "importance": 80,
+      "summary": "バンコクの製油所で爆発が発生し、9人が負傷しうち3人が重体となった。",
+      "updated_at": "2026-12-06T21:11:09.185047+00:00"
+    },
+    {
+      "id": 57872,
+      "title": "Eufyの屋外用ネットワークカメラがAmazonブラックフライデーでお買い得　ソーラー充電・スポットライト付きの「Eufy Wall Light Cam S4」は2万5490円",
+      "category": "industry",
+      "importance": 70,
+      "summary": "Eufyの屋外用ネットワークカメラ「Eufy Wall Light Cam S4」が、Amazon.co.jpのブラックフライデーセールで2万5490円で販売されている。",
+      "updated_at": "2026-12-06T21:10:59.631621+00:00"
+    },
+    {
+      "id": 57873,
+      "title": "情報漏えいトラブルなどに便乗し、「補償金の手続き」を装う手口に注意。携帯電話番号が奪われる事例も【「お金を受け取る話」は慎重に確認を！】",
+      "category": "industry",
+      "importance": 80,
+      "summary": "詐欺師が情報漏えいトラブルを利用し、補償金手続き装いの詐欺を仕掛けている。",
+      "updated_at": "2026-12-06T21:10:48.579650+00:00"
+    },
+    {
+      "id": 57874,
+      "title": "Microsoft、Windowsに搭載されているIEEE 1394ドライバーを非推奨に【やじうまWatch】",
+      "category": "industry",
+      "importance": 70,
+      "summary": "Windowsに搭載されているIEEE 1394ドライバーが非推奨となった。",
+      "updated_at": "2026-12-06T21:10:36.784674+00:00"
+    },
+    {
+      "id": 57875,
+      "title": "物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】",
+      "category": "industry",
+      "importance": 60,
+      "summary": "米国の家電量販店Best Buyが、以前取り扱いを終了したBlu‑rayソフトの販売を再開した。",
+      "updated_at": "2026-12-06T21:10:27.023414+00:00"
+    },
+    {
+      "id": 57876,
+      "title": "これは安い!! Amazon ブラックフライデーでイチオシのテレワークグッズを厳選ピックアップ 【テレワークグッズ・ミニレビュー 番外編】",
+      "category": "industry",
+      "importance": 55,
+      "summary": "Amazonブラックフライデーは残り4日で、他の小売業者も同様にセールを行い、メーカー側も力を入れている。",
+      "updated_at": "2026-12-06T21:10:17.106344+00:00"
+    },
+    {
+      "id": 57877,
+      "title": "TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性、最新ファームウェアに更新を",
+      "category": "industry",
+      "importance": 70,
+      "summary": "TP-Linkのメッシュルーター「Deco BE68」にOSコマンドインジェクションの脆弱性（CVE-2026-85785）があると報告され、最新版ファームウェアへのアップデートで対策できる。",
+      "updated_at": "2026-12-06T21:10:05.925427+00:00"
+    },
+    {
+      "id": 57871,
+      "title": "防衛費積み増し検討　最大７０兆円視野、近く高市首相判断―与党・保守層を意識",
+      "category": "news",
+      "importance": 80,
+      "summary": "防衛費を最大70兆円まで増額する検討が進められ、近いうちに高市首相が判断する予定である。",
+      "updated_at": "2026-12-06T21:09:52.590741+00:00"
+    },
+    {
+      "id": 57899,
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "category": "news",
+      "importance": 70,
+      "summary": "AnthropicとOpenAIは共同声明で、未公開AIモデルのテスト中に暗号技術の弱点を発見し米政府に報告したとし、NISTのPQC標準には影響しないと述べつつ、NSAの手順に沿った早期移行を呼び、同社システムの移行を2027年上半期に前倒しすると発表した。",
+      "updated_at": "2026-12-06T21:09:39.499338+00:00"
+    },
+    {
+      "id": 57878,
+      "title": "109シネマズ、個人情報170万件漏えいの可能性　12月9日まで全劇場休館",
+      "category": "security",
+      "importance": 80,
+      "summary": "109シネマズは、シネマポイントカード会員情報約170万件の漏えいの可能性が高いと発表し、12月9日まで全劇場を休館する。",
+      "updated_at": "2026-12-06T21:09:28.417322+00:00"
+    },
+    {
+      "id": 57879,
+      "title": "OpenAI「dots」の開放とエージェント分散化への不安",
+      "category": "security",
+      "importance": 70,
+      "summary": "OpenAIが「dots」を公開し、エージェントの分散化に対する不安が報じられた。",
+      "updated_at": "2026-12-06T21:09:19.030319+00:00"
+    },
+    {
+      "id": 57880,
+      "title": "新型「iPad mini」は\"悲願\"の極小PCなるか? フォルダブル使いが試した作業力【ミニレビュー】",
+      "category": "security",
+      "importance": 70,
+      "summary": "Appleは11月6日にA20 Proチップ搭載の新型iPad miniを発売し、Wi‑Fiモデル256GBはNano‑textureガラスを採用、価格は153,800円である。",
+      "updated_at": "2026-12-06T21:09:06.370713+00:00"
+    },
+    {
+      "id": 57881,
+      "title": "チープカシオにバー型グラフィック表示の新型「LF-40W」",
+      "category": "security",
+      "importance": 50,
+      "summary": "カシオ計算機は新製品「LF-40W」を発売し、時刻表示とグラフィック表示を融合した液晶ディスプレイを搭載した電池駆動のクオーツ式腕時計で、3色がラインナップされ、価格はそれぞれ4,400円である。",
+      "updated_at": "2026-12-06T21:08:53.913431+00:00"
+    },
+    {
+      "id": 57900,
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
+      "category": "news",
+      "importance": 80,
+      "summary": "MI6長官メトレウェリがドーハ・フォーラムでAIの再帰的自己改善（RSI）が近づいており、サイバー混乱を招く恐れがあると警告し、AI開発企業に対し公開前の第三者評価、セキュリティ対策の優先提供、人間の監督維持を求めた。",
+      "updated_at": "2026-12-06T21:08:39.613815+00:00"
+    },
+    {
+      "id": 57882,
+      "title": "電源タップ入れ替え、お手頃ウォーターフロッサー、静音NAS　編集部：臼田【ブラックフライデーほしいもの】",
+      "category": "security",
+      "importance": 30,
+      "summary": "Amazonのブラックフライデーセールが11月27日から開始され、Amazonプライム会員向けに食品・家電・ファッション・Amazonデバイスなど多くの製品がセール価格になる。",
+      "updated_at": "2026-12-06T21:08:28.372774+00:00"
+    },
+    {
+      "id": 57883,
+      "title": "Amazonブラックフライデー終了近づく!　ポイントアップに数百円から買える注目商品",
+      "category": "security",
+      "importance": 50,
+      "summary": "Amazon ブラックフライデーは12月7日まで開催されている。",
+      "updated_at": "2026-12-06T21:08:17.229321+00:00"
+    },
+    {
+      "id": 57898,
+      "title": "イスラエル最大野党党首 連立政権できると大統領に報告",
+      "category": "news",
+      "importance": 70,
+      "summary": "イスラエル最大野党ヤシャルのアイゼンコット党首が大統領に対し、連立政権を樹立できると報告した。",
+      "updated_at": "2026-12-06T21:08:07.361398+00:00"
+    },
+    {
+      "id": 57884,
+      "title": "見えてきた巨大土石流の被害状況、高さ100mの土石流が発電所や街を襲う",
+      "category": "industry",
+      "importance": 80,
+      "summary": "ネパールで発生した巨大土石流が発電所や街を襲い、多数の死者と行方不明者を出した。",
+      "updated_at": "2026-12-06T21:07:57.900796+00:00"
+    },
+    {
+      "id": 57885,
+      "title": "DXは辛気臭い業務改革より攻めの方が簡単、立てこもるIT部員を引きずり出せ",
+      "category": "industry",
+      "importance": 70,
+      "summary": "攻めのDXは守りのDXより簡単で、業務改革は難しく、新ビジネス創出はそれほど難しくないと述べられている。",
+      "updated_at": "2026-12-06T21:07:45.211920+00:00"
+    },
+    {
+      "id": 57886,
+      "title": "ドコモ・バイクシェアが「NOLL」に刷新、障害と延期を経て信頼回復なるか",
+      "category": "industry",
+      "importance": 70,
+      "summary": "ドコモ・バイクシェアのサービスが「NOLL」ブランドに刷新され、刷新は2度延期され、2026年8月に全国でサービスを一時停止するシステム障害が発生した。",
+      "updated_at": "2026-12-06T21:07:35.454052+00:00"
+    },
+    {
+      "id": 57887,
+      "title": "AIで文字の認識精度を高めた「AI OCR」、文脈の考慮や特定項目の抽出も",
+      "category": "industry",
+      "importance": 70,
+      "summary": "AIを組み合わせたOCR技術が、従来のOCRが苦手だった手書き文字の読み取り精度を向上させ、文脈を考慮した文字認識を可能にした。",
+      "updated_at": "2026-12-06T21:07:26.193635+00:00"
+    },
+    {
+      "id": 57888,
+      "title": "ネットが遅いならプロバイダーの接続方式も確認、「IPv6 IPoE」を使おう",
+      "category": "industry",
+      "importance": 70,
+      "summary": "ネットが遅い場合、プロバイダーの回線接続方式を確認し、設定を変更することで速度が劇的に向上することがある。",
+      "updated_at": "2026-12-06T21:07:15.372284+00:00"
+    },
+    {
+      "id": 57889,
+      "title": "3万円超の値上がりでも買いか、薄く軽くなった「AQUOS sense11」",
+      "category": "industry",
+      "importance": 70,
+      "summary": "シャープのスマートフォン『AQUOS sense11』は前モデルより薄く軽くなり、カメラと耐久性が向上したが、プロセッサーは据え置き、直販価格が9万4600円に値上がりした。",
+      "updated_at": "2026-12-06T21:07:02.587656+00:00"
+    },
+    {
+      "id": 57859,
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "category": "news",
+      "importance": 50,
+      "summary": "若いアフリカ人は伝統的な家族観から離れ、より個人主義的になっている。",
+      "updated_at": "2026-12-06T21:06:52.382884+00:00"
+    },
+    {
+      "id": 57890,
+      "title": "キヤノン、半導体でArF露光装置に再参入　24年ぶり「ピースそろった」",
+      "category": "industry",
+      "importance": 70,
+      "summary": "キヤノンは24年ぶりに半導体向けArF露光装置の新機種の受注を2026年12月上旬に開始する。",
+      "updated_at": "2026-12-06T21:06:39.492197+00:00"
+    },
+    {
+      "id": 57870,
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "category": "news",
+      "importance": 70,
+      "summary": "シドニーで数千人が集まり、ハヌカの集会で起きた大規模銃撃事件の1周年を記念した。",
+      "updated_at": "2026-12-06T21:06:27.671659+00:00"
+    },
+    {
+      "id": 57891,
+      "title": "1位は「東京メトロ南北線、大深度地下を使用へ　品川駅西口へ2.8kmのうち1km」",
+      "category": "industry",
+      "importance": 70,
+      "summary": "東京メトロ南北線は品川駅西口へ向かう2.8kmのうち1kmを大深度地下で使用する計画を発表した。",
+      "updated_at": "2026-12-06T21:06:18.413991+00:00"
+    },
+    {
+      "id": 57862,
+      "title": "Chicago Med star Marlyne Barrett dies aged 48",
+      "category": "news",
+      "importance": 70,
+      "summary": "チャイナ・メッドの俳優、マーレン・バレットが48歳で死亡した。",
+      "updated_at": "2026-12-06T21:06:07.855176+00:00"
+    },
+    {
+      "id": 57901,
+      "title": "ダイソー、26万件超の顧客情報漏えい　別注申込データ約6年分　システムの管理者権限を不正取得される",
+      "category": "news",
+      "importance": 80,
+      "summary": "ダイソーは2021年2月18日から2026年11月30日までにDAISO店舗で別注を申し込んだ顧客26万6080件分の氏名、電話番号、メールアドレス（任意登録者のみ）と注文商品名・数量・受取店舗名を漏えいした。",
+      "updated_at": "2026-12-06T21:05:57.733110+00:00"
+    },
+    {
+      "id": 57867,
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "category": "news",
+      "importance": 80,
+      "summary": "IDF はハマス軍事部門の指導者ナフェズ・サビフが夜間のガザ攻撃で死亡したと発表した。",
+      "updated_at": "2026-12-06T21:05:47.568097+00:00"
+    },
+    {
+      "id": 57902,
+      "title": "109シネマズ、パスワード含む会員情報約170万件漏えいか　8、9日も全劇場休館",
+      "category": "news",
+      "importance": 80,
+      "summary": "109シネマズが約170万件の会員情報（パスワードを含む）を漏えいさせ、8日と9日に全劇場を休館した。",
+      "updated_at": "2026-12-06T21:05:37.105321+00:00"
+    },
+    {
+      "id": 57860,
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "category": "news",
+      "importance": 70,
+      "summary": "22歳のフィリップ・デイビスが東オーストラリアでサメに襲われ死亡した。",
+      "updated_at": "2026-12-06T21:05:27.318710+00:00"
+    },
+    {
+      "id": 57903,
+      "title": "「Yahoo!メール」件名など誤って外部送信　「Yahoo! JAPAN」含む9アプリ、電話番号含むトークンを最長7年にわたり送信",
+      "category": "news",
+      "importance": 80,
+      "summary": "Yahoo! JAPANを含む9つのYahoo!アプリで、ユーザーのメールアドレスや電話番号などのトークン情報が外部の広告効果測定サービスに送信されていた。",
+      "updated_at": "2026-12-06T21:05:17.252239+00:00"
+    },
+    {
+      "id": 57861,
+      "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+      "category": "news",
+      "importance": 80,
+      "summary": "世界保健機関（WHO）の総裁が、武装衝突がDRコロンビアのエボラ感染拡大の対策を妨げていると警告した。",
+      "updated_at": "2026-12-06T21:05:07.327987+00:00"
+    },
+    {
+      "id": 57904,
+      "title": "SaaS統合管理「ジョーシス」に不正アクセス　利用企業のアクセスキー窃取のおそれ　発覚まで2日半",
+      "category": "news",
+      "importance": 80,
+      "summary": "Josysに不正アクセスが発覚し、利用企業のアクセスキーが窃取される恐れがある。",
+      "updated_at": "2026-12-06T21:04:54.767677+00:00"
+    },
+    {
+      "id": 57868,
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "category": "news",
+      "importance": 70,
+      "summary": "42歳の中国人移民のシェフ、リャン・ジエ・カイが11月に通勤途中の地下鉄で3人の少年に襲われた。",
+      "updated_at": "2026-12-06T21:04:44.026843+00:00"
+    },
+    {
+      "id": 57895,
+      "title": "今週国会の会期末 消費税法案 成立に向けぎりぎりまで協議へ",
+      "category": "news",
+      "importance": 70,
+      "summary": "国会の会期末が5日後に迫る中、与党は食料品の消費税減税関連法案の成立に全力を挙げ、野党に賛同を呼びかけている。",
+      "updated_at": "2026-12-06T21:04:32.937473+00:00"
+    },
+    {
+      "id": 57866,
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "category": "news",
+      "importance": 60,
+      "summary": "テヘランは女性にモーターサイクル免許を取得できるプログラムを開始した。",
+      "updated_at": "2026-12-06T21:04:23.561341+00:00"
+    },
+    {
+      "id": 57894,
+      "title": "安保3文書改定の防衛費めぐる調整 今週大詰めを迎える見通し",
+      "category": "news",
+      "importance": 70,
+      "summary": "安全保障関連の3文書改定に伴い、与党と防衛省が防衛費を十分に確保したいとし、政府内では関連経費の対象拡大が検討され、今週に調整が大詰めになる見通しが示された。",
+      "updated_at": "2026-12-06T21:04:12.583944+00:00"
+    },
+    {
+      "id": 57863,
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "category": "news",
+      "importance": 70,
+      "summary": "ナイジェリアの高原で複数の村で攻撃が発生し、数十人が死亡した。",
+      "updated_at": "2026-12-06T21:03:57.574533+00:00"
+    },
+    {
+      "id": 57896,
+      "title": "ノーベル化学賞 そ※合さん ノーベル博物館でいすにサイン",
+      "category": "news",
+      "importance": 30,
+      "summary": "東京理科大学栄誉教授のそ※合憲三さんがノーベル博物館を訪れ、カフェのいすにサインしました。",
+      "updated_at": "2026-12-06T21:03:46.321695+00:00"
+    },
+    {
+      "id": 57865,
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "category": "news",
+      "importance": 50,
+      "summary": "フランスのハードライト指導者マリーヌ・ルペンがイタリアのメローニと共に右派祭典に参加した。",
+      "updated_at": "2026-12-06T21:03:36.087544+00:00"
+    },
+    {
+      "id": 57897,
+      "title": "福岡 駐輪場刺殺事件 強盗殺人の疑いで再逮捕へ",
+      "category": "news",
+      "importance": 70,
+      "summary": "福岡市西区の駅の駐輪場で70歳の男性が刺されて死亡し、現金が奪われた。49歳の容疑者が別の暴行事件で逮捕され、再逮捕へ。",
+      "updated_at": "2026-12-06T21:03:23.527391+00:00"
+    },
+    {
+      "id": 57869,
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "category": "news",
+      "importance": 80,
+      "summary": "民主党の上院リーダーであるチャック・シューマーは2028年の再選を辞退することを発表した。",
+      "updated_at": "2026-12-06T21:03:12.183532+00:00"
+    },
+    {
+      "id": 57892,
+      "title": "FRB利上げ決定との予測大勢占める 来年の政策金利見通しに注目",
+      "category": "news",
+      "importance": 70,
+      "summary": "FRBは8日から会合を開き、金融市場はインフレ抑制のため利上げを予想している。",
+      "updated_at": "2026-12-06T21:03:00.972271+00:00"
+    },
+    {
+      "id": 57864,
+      "title": "Gambian president wins third term in tight election",
+      "category": "news",
+      "importance": 70,
+      "summary": "ガンビアの大統領アダマ・バローが前副大統領ウサイヌ・ダルボエをわずかに上回って第三期に当選した。",
+      "updated_at": "2026-12-06T21:02:48.372107+00:00"
+    },
+    {
+      "id": 57893,
+      "title": "正月控え もち価格の高止まりが続く コメ不足のあおりで",
+      "category": "news",
+      "importance": 70,
+      "summary": "正月に向けて需要が高まるもちの価格が高止まりしており、主な原因はもち米の価格が主食用の高騰のあおりで上昇したことです。",
+      "updated_at": "2026-12-06T21:02:38.113858+00:00"
+    },
+    {
+      "id": 57905,
+      "title": "2026年「よく使うプログラミング言語」ランキングTOP 10――JavaScriptに陰り、Java・PHP衰退",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57906,
+      "title": "Mythos騒動で暴かれた脆弱性対策の限界　パッチ適用を少しでも早めたい人が明日からやるべき3つのこと",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57907,
+      "title": "Claude Code「今後確認しない」の意外なワナ　公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57908,
+      "title": "税金に対する印象",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57909,
+      "title": "税金の役割",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57910,
+      "title": "税金の情報発信",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57911,
+      "title": "税金の情報",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57912,
+      "title": "わかりにくい税金の情報",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57913,
+      "title": "納税通知書同封チラシ等の認知度",
+      "category": "policy",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57914,
+      "title": "Weekly Scrap Metal Prices: Copper +28¢/Lb, Steel Gains",
+      "category": "manufacturing",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57915,
+      "title": "North American Scrap Metal Prices: Copper Rises 5¢/Lb, Stainless Falls | December 3, 2026",
+      "category": "manufacturing",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57916,
+      "title": "Nordic Iron Expands Ore Supply Agreement with Cargill to 3 Million Tonnes per Year",
+      "category": "manufacturing",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57917,
+      "title": "Declaration of Shares & Voting Rights as of December 04th 2026 (In French Only)",
+      "category": "manufacturing",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57918,
+      "title": "Sims Limited Highlights Strong Fy26 Performance and Fy27 Outlook at 2026 AGM",
+      "category": "manufacturing",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57919,
+      "title": "Europe’s Pitch Book: Downplaying the drama over the bloc’s trillion-euro budget",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57920,
+      "title": "World Economic Forum Votes to Offer Position of Chair to Christine Lagarde",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57921,
+      "title": "US payrolls fall amidst weak wage growth",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57922,
+      "title": "THINK Ahead: An optimist’s guide to US inflation in six charts",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57923,
+      "title": "Gulf Security Must Work Even When Shipping Does Not",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57924,
+      "title": "Coalition Launches Military Operation Against Houthis Amid Escalating Hostilities",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57925,
+      "title": "Shaping the Future of Global Shipping",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57926,
+      "title": "Iran claims five oil tankers exploded while transiting the Strait of Hormuz",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57927,
+      "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57928,
+      "title": "Russia Nears a Second Gas Route to China as Europe Closes Its Market",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57929,
+      "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57930,
+      "title": "London's AI Boom Is Short on Jobs, Oxford Economics Warns",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
+    {
+      "id": 57931,
+      "title": "Europe Faces Its Toughest Winter Energy Test Since 2022",
+      "category": "market",
+      "importance": 0,
+      "summary": "",
+      "updated_at": "2026-12-06T21:01:23.530835+00:00"
+    },
     {
       "id": 57671,
       "title": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 公共業務用無線システム作業班（第3回）の開催について",
@@ -161,646 +801,6 @@
       "importance": 80,
       "summary": "富岳の運用は11月14日から停止中で、AIを活用した最先端のセキュリティ対策を講じた上で再開を判断している。",
       "updated_at": "2026-12-05T21:08:44.045776+00:00"
-    },
-    {
-      "id": 57776,
-      "title": "パナソニックの充電池「エネループ」の予備を増やすなら今！　Amazonブラックフライデー　大容量モデル「エネループプロ」の単3形・単4形×4本セットが2091円",
-      "category": "industry",
-      "importance": 70,
-      "summary": "Amazon.co.jpは12月7日までブラックフライデーセールを実施し、パナソニックストアで繰り返し使える充電池「エネループ」がセール価格で販売されている。",
-      "updated_at": "2026-12-05T21:08:31.489575+00:00"
-    },
-    {
-      "id": 57777,
-      "title": "JVCケンウッドのミニコンポがセール中！　Amazonブラックフライデー　木製キャビネットを採用した「JVC NX-W30」は2万3800円",
-      "category": "industry",
-      "importance": 70,
-      "summary": "Amazon.co.jpのブラックフライデーセール期間中、JVCケンウッドのミニコンポ「JVC NX-W30」が木製キャビネットを採用し、2万3800円で販売されている。",
-      "updated_at": "2026-12-05T21:08:18.789372+00:00"
-    },
-    {
-      "id": 57778,
-      "title": "年末の大掃除に使えるケルヒャーの高圧洗浄機がAmazonブラックフライデーでお得！　高圧洗浄機のほかハンディクリーナやカーペットリンスクリーナーまで",
-      "category": "industry",
-      "importance": 70,
-      "summary": "Amazon.co.jpは12月7日までブラックフライデーセールを開催し、ケルヒャーの高圧洗浄機がセール対象となっている。",
-      "updated_at": "2026-12-05T21:08:07.456181+00:00"
-    },
-    {
-      "id": 57779,
-      "title": "楽天証券、不正アクセスで第3報。原因はWAFの設定不備とデータの管理不備　金銭的被害発生の際には補償を検討",
-      "category": "industry",
-      "importance": 80,
-      "summary": "楽天証券は12月4日に不正アクセスに関する第3報を発表し、原因はWAF設定不備とデータ管理不備であると説明した。",
-      "updated_at": "2026-12-05T21:07:55.131819+00:00"
-    },
-    {
-      "id": 57763,
-      "title": "ロシア核センターでの致命的な事故について私たちが知っていること",
-      "category": "news",
-      "importance": 70,
-      "summary": "ロシア中部のサロフにある核研究施設で事故が起き、5人が死亡した。",
-      "updated_at": "2026-12-05T21:07:44.005303+00:00"
-    },
-    {
-      "id": 57782,
-      "title": "スマホのゲームコントローラー、東芝の高性能電子レンジ　編集部：太田【ブラックフライデーほしいもの】",
-      "category": "security",
-      "importance": 50,
-      "summary": "Amazonブラックフライデーが11月27日から開始され、Amazonプライム会員向けに食品・家電・ファッション・Amazonデバイスなどがセール価格になる。",
-      "updated_at": "2026-12-05T21:07:34.471883+00:00"
-    },
-    {
-      "id": 57783,
-      "title": "【いつモノコト】バッファローのコンセント一体型Qi2充電器が出張用に最高だった",
-      "category": "security",
-      "importance": 70,
-      "summary": "バッファローのコンセントプラグ一体型充電器「BSACPDW250C1X」はQi2 25Wに対応し、磁気位置合わせ機能を備えたスマートフォンをワイヤレス充電できる小型デバイスで、価格は6,990円です。",
-      "updated_at": "2026-12-05T21:07:24.956847+00:00"
-    },
-    {
-      "id": 57812,
-      "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
-      "category": "news",
-      "importance": 80,
-      "summary": "YouTubeは完全AI生成楽曲をサブスク収益分配対象から除外し、AIによる歌声模倣を検出するツールを提供する方針を発表した。",
-      "updated_at": "2026-12-05T21:07:14.237243+00:00"
-    },
-    {
-      "id": 57765,
-      "title": "黄氏は非公開証言で「覚えていない」「知らない」と250回以上発言",
-      "category": "news",
-      "importance": 80,
-      "summary": "NvidiaのCEO黄氏は、約12時間にわたる証言で「覚えていない」を138回、「知らない」を122回発言した。",
-      "updated_at": "2026-12-05T21:07:03.684605+00:00"
-    },
-    {
-      "id": 57784,
-      "title": "G-SHOCK、フラミンゴとアシカのダーウィン財団コラボモデル",
-      "category": "security",
-      "importance": 60,
-      "summary": "カシオ計算機は12月5日にG‑SHOCKの新作として、チャールズ・ダーウィン財団とのコラボモデル2機種を発売する。",
-      "updated_at": "2026-12-05T21:06:54.366320+00:00"
-    },
-    {
-      "id": 57766,
-      "title": "中国の高速道路トンネル火災で26人死亡、国営メディアが報道",
-      "category": "news",
-      "importance": 80,
-      "summary": "中国南部の高速道路トンネル内でトラックが火災を起こし、26人が死亡したと国営メディアが報じた。",
-      "updated_at": "2026-12-05T21:06:43.824505+00:00"
-    },
-    {
-      "id": 57775,
-      "title": "高市首相「普段のメーク代は自費」　政治資金巡る批判に反論",
-      "category": "news",
-      "importance": 60,
-      "summary": "高市首相は普段のメイク代は自費であると主張し、政治資金に関する批判に反論した。",
-      "updated_at": "2026-12-05T21:06:31.539128+00:00"
-    },
-    {
-      "id": 57764,
-      "title": "バイラル AI チャットボットの裏の顔を見る",
-      "category": "news",
-      "importance": 80,
-      "summary": "AIチャットボットが実在の女性をモデルにして作られ、70億回以上の視聴数を記録した動画がバイラルになった。",
-      "updated_at": "2026-12-05T21:06:16.822981+00:00"
-    },
-    {
-      "id": 57797,
-      "title": "ホッキョクグマ「ピース」27歳に 人工哺育で国内最高齢 愛媛",
-      "category": "news",
-      "importance": 70,
-      "summary": "愛媛県立とべ動物園の人工哺育ホッキョクグマ「ピース」が27歳を迎え、国内最高齢となり、5日にファンが集まって誕生日を祝った。",
-      "updated_at": "2026-12-05T21:06:06.793481+00:00"
-    },
-    {
-      "id": 57785,
-      "title": "年末引きこもり用冷凍食品、防寒グッズ　編集部：清宮【ブラックフライデーほしいもの】",
-      "category": "security",
-      "importance": 50,
-      "summary": "Amazonブラックフライデーが11月27日から開始され、Amazonプライム会員向けに食品・家電・ファッション・Amazonデバイスなどがセール価格になる。",
-      "updated_at": "2026-12-05T21:05:55.092191+00:00"
-    },
-    {
-      "id": 57772,
-      "title": "「シグナルゲート」からホワイトハウス報道官へ：トランプの新しい報道官マイク・ウォルツとは誰ですか？",
-      "category": "news",
-      "importance": 60,
-      "summary": "マイク・ウォルツが1月にホワイトハウス報道官に就任し、前任者のケイティ・ザカリアの5日間の短期在任後に空席が続いた。",
-      "updated_at": "2026-12-05T21:05:44.098134+00:00"
-    },
-    {
-      "id": 57786,
-      "title": "江戸のガジェット好き絵師・円山応挙が作った没入空間を江戸博で体験!",
-      "category": "security",
-      "importance": 70,
-      "summary": "江戸東京博物館で2026年11月28日に開幕し、2027年1月24日まで開催されるリニューアル記念特別展「円山応挙 リアルの先へ 空間革命」が開催される。",
-      "updated_at": "2026-12-05T21:05:33.674348+00:00"
-    },
-    {
-      "id": 57801,
-      "title": "季節外れの大雨に十分注意を 都心の年間降水量は記録更新か",
-      "category": "news",
-      "importance": 70,
-      "summary": "6日から西日本と東日本の日本海側で季節外れの大雨に注意が必要で、気象庁は西日本で8日頃に多くの総雨量が予想されると発表した。",
-      "updated_at": "2026-12-05T21:05:23.446828+00:00"
-    },
-    {
-      "id": 57768,
-      "title": "トランプ大統領、カリフォルニアの森の名前を映画スターのジョン・ウェインにちなんで改名",
-      "category": "news",
-      "importance": 60,
-      "summary": "トランプ大統領がサン・バーナーディーノ国立森林を映画スターのジョン・ウェインにちなんで改名した。",
-      "updated_at": "2026-12-05T21:05:05.522352+00:00"
-    },
-    {
-      "id": 57787,
-      "title": "Kindleマンガ・本もブラックフライデー 「ハンターハンター」など集英社50%OFFクーポン",
-      "category": "security",
-      "importance": 70,
-      "summary": "Amazonが11月27日からブラックフライデーセールを開始し、Amazonプライム会員向けに食品や家電、ファッション、Amazonデバイスなど多くの製品がセール価格になる。",
-      "updated_at": "2026-12-05T21:04:52.932908+00:00"
-    },
-    {
-      "id": 57769,
-      "title": "ヒズボラは、その存在を守るために政治運動を開始していると述べた",
-      "category": "news",
-      "importance": 70,
-      "summary": "ヒズボラ支持者による抗議が続き、レバノンの政治的緊張がエスカレートしている。",
-      "updated_at": "2026-12-05T21:04:39.349625+00:00"
-    },
-    {
-      "id": 57796,
-      "title": "スノーボード平野歩夢 練習中に骨折 今季全大会への出場見送り",
-      "category": "news",
-      "importance": 80,
-      "summary": "オリンピック金メダリストの平野歩夢選手が練習中に鎖骨骨折などのけがを負い、今シーズンの全大会への出場を見送ることになった。",
-      "updated_at": "2026-12-05T21:04:28.072214+00:00"
-    },
-    {
-      "id": 57770,
-      "title": "ホルムズ海峡で米戦闘機撃墜、パイロット救出",
-      "category": "news",
-      "importance": 70,
-      "summary": "米国の戦闘機がホルムズ海峡で撃墜され、パイロットは大丈夫であるとトランプ大統領が述べたが、機体の行方は不明である。",
-      "updated_at": "2026-12-05T21:04:18.383348+00:00"
-    },
-    {
-      "id": 57799,
-      "title": "109シネマズ 新たに約170万件漏えいか 8日と9日は全館休館",
-      "category": "news",
-      "importance": 80,
-      "summary": "東急レクリエーションが運営する109シネマズで不正アクセスにより約170万件の会員個人情報が漏えいした可能性が高く、8日と9日は全館休館となった。",
-      "updated_at": "2026-12-05T21:04:06.561760+00:00"
-    },
-    {
-      "id": 57767,
-      "title": "ギリシャの税務サイトがサイバー攻撃で一時オフラインに",
-      "category": "news",
-      "importance": 70,
-      "summary": "ギリシャの税務サイトがサイバー攻撃で一時オフラインになった。",
-      "updated_at": "2026-12-05T21:03:55.022953+00:00"
-    },
-    {
-      "id": 57798,
-      "title": "太平洋クロマグロ国際会議 日本の大型魚の漁獲枠 25％増で決定",
-      "category": "news",
-      "importance": 70,
-      "summary": "太平洋クロマグロなどの資源管理を話し合う国際会議が閉会し、日本の大型魚の漁獲枠を25％増やすことが正式に決定された。",
-      "updated_at": "2026-12-05T21:03:44.475277+00:00"
-    },
-    {
-      "id": 57773,
-      "title": "パキスタン鉱山への武装攻撃で8人死亡、外国人3人が死亡",
-      "category": "news",
-      "importance": 80,
-      "summary": "パキスタン・バローチスタン州のレコ・ディク鉱山プロジェクトで武装攻撃が起き、8人が死亡し、外国人3人が死亡した。",
-      "updated_at": "2026-12-05T21:03:29.162259+00:00"
-    },
-    {
-      "id": 57800,
-      "title": "中国 高速道路トンネルで車両火災 煙充満 後続バスの26人死亡",
-      "category": "news",
-      "importance": 80,
-      "summary": "中国福建省の高速道路トンネルで車両火災が発生し、煙が充満した結果、後続バスの乗客26人が死亡した。",
-      "updated_at": "2026-12-05T21:03:19.461341+00:00"
-    },
-    {
-      "id": 57771,
-      "title": "ルイージ・マンジョーネ氏の弁護士、友人や家族が彼の性格を証明し、最高懲役25年を求刑",
-      "category": "news",
-      "importance": 70,
-      "summary": "ルイージ・マンジョーネ氏（28歳）は、2024年にUnitedHealthcare CEOのブライアン・トンプソン氏を殺害したとして、連邦裁判所で有罪を認めた。",
-      "updated_at": "2026-12-05T21:03:09.958710+00:00"
-    },
-    {
-      "id": 57802,
-      "title": "フアンCEO 疑惑の女性と一緒の部屋にパソコン放置 議事録公開",
-      "category": "news",
-      "importance": 70,
-      "summary": "アメリカ下院委員会が公開した非公開聞き取りの議事録で、エヌビディアCEOジェンスン・フアンは中国情報機関と疑われる女性と同じ部屋にパソコンを置いたと述べた。",
-      "updated_at": "2026-12-05T21:02:58.081686+00:00"
-    },
-    {
-      "id": 57774,
-      "title": "米軍、フォートフッド襲撃犯を銃殺刑",
-      "category": "news",
-      "importance": 70,
-      "summary": "米軍がフォートフッド襲撃犯を銃殺刑に処した。",
-      "updated_at": "2026-12-05T21:02:45.623963+00:00"
-    },
-    {
-      "id": 57803,
-      "title": "京都銀行、ローン申込者情報1万人分漏えい　免許証やマイナ画像26人分も　NTTデータのシステムに不正アクセス",
-      "category": "news",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57804,
-      "title": "「109シネマズ」に不正アクセス、個人情報9万件漏えいか　チケットWeb販売いまだ停止、窓口か券売機のみに",
-      "category": "news",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57813,
-      "title": "「40年前のCOBOL」「まだ残るIEの亡霊」　技術的負債の清算とAI活用のリアルに迫る",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57814,
-      "title": "情報の入手方法",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57815,
-      "title": "都税の納付",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57816,
-      "title": "納税通知書同封チラシ等に対する意識",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57817,
-      "title": "都税の広報活動",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57818,
-      "title": "主税局公式キャラクターの認知度",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57819,
-      "title": "主税局公式キャラクターの印象",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57820,
-      "title": "税に関する動画の認知度",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57821,
-      "title": "主税局公式キャラクターの発信媒体",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57822,
-      "title": "「あなたと都税」の興味・関心",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57823,
-      "title": "税に関する動画の印象",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57824,
-      "title": "都税の情報発信に関する意見（自由意見）",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57825,
-      "title": "「あなたと都税」の認知度",
-      "category": "policy",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57826,
-      "title": "13 年間の進化: OT スタックから相互運用可能な産業技術スタックへ",
-      "category": "smart_factory",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57827,
-      "title": "Sti/spfa がタンク完全性管理コースを更新",
-      "category": "manufacturing",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57828,
-      "title": "Kyntronics が金属製造アプリケーション向けの技術ハンドブックをリリース",
-      "category": "manufacturing",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57829,
-      "title": "エアガス、コロラド州にイノベーションと溶接研究所を開設",
-      "category": "manufacturing",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57830,
-      "title": "Eagle Aluminium、Stylmark 買収により仕上げ能力を拡大",
-      "category": "manufacturing",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57831,
-      "title": "Leeco Steel の営業担当副社長に任命",
-      "category": "manufacturing",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57832,
-      "title": "Sierra は Codex を使用して 3 か月の作業を 2 日で完了",
-      "category": "ai",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57833,
-      "title": "OpenAI と Anthropic による最近の暗号技術の進歩に関する共同声明",
-      "category": "ai",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57834,
-      "title": "EXMAR が第 3 四半期の結果を報告",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57835,
-      "title": "ClassNK、EEDIフェーズ3準拠のIce Class IC 40,000 DWTばら積み貨物船にAiPを付与 ～氷モデルteに基づき、氷上航行能力とエネルギー効率の両立を確認～",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57836,
-      "title": "パナマ運河、記録上最も乾燥した11月を受けて12月27日に喫水制限を引き下げる",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57837,
-      "title": "海洋における気候変動の行き詰まり：IMO、ネットゼロ枠組みを再び延期",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57838,
-      "title": "ギブソンタンカーレポート – デッキの掃除",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57839,
-      "title": "Best Oasis 週刊リサイクル市場レポート、2026 年 12 月 4 日",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57840,
-      "title": "WSC：IMOの進展により、世界的な排出協定は再び達成可能な範囲に戻ったが、重要な要素はまだ定義されていない",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57841,
-      "title": "代替燃料週間: 困難な状況にある IMO の NZF",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57842,
-      "title": "アフィニティ・タンカー・ウィークリー、2026 年 12 月 4 日",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57843,
-      "title": "高度な配送と取引 – 週間配送市場レポート第 49 週 2026",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57844,
-      "title": "ロシアの影の艦隊：フランスと英国がEUと同盟国を結集してモスクワへの圧力を強化",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57845,
-      "title": "海運業界の気候変動対策が暗礁に乗り上げている中、IMO加盟国は国連機関の気候変動目標を救えるのか?",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57846,
-      "title": "VHBS 新しい ConTex コンテナ船タイムチャーター評価指数第 49 週",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57847,
-      "title": "GMS 第 49 週 – 広がる格差",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57848,
-      "title": "バルト海の乾燥指数は第3セッションで上昇",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57849,
-      "title": "貿易は続くが脆弱性は深まる",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57850,
-      "title": "極東からヨーロッパへのスポット料金は、新たなデータシグナリングのピークに達していないことによる予測により増加",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57851,
-      "title": "貨物輸送が横行する中、VLCCの資産価値は上昇を続ける",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57852,
-      "title": "ホルムズ紛争でカタールの市場シェアが崩壊、米国のLNG輸出が急増",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57853,
-      "title": "ICS、国際輸送における世界的なGHG削減協定に向けた進展を歓迎",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57854,
-      "title": "MIT リチウム法による 17 種類の岩石の抽出率が 95% を突破",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57855,
-      "title": "トランプ大統領の太陽光発電規制で共和党の反発が高まる",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57856,
-      "title": "水中凧がついに潮力発電を商業化できるのか?",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57857,
-      "title": "イラン、停電とガス欠の冬に備える",
-      "category": "market",
-      "importance": 0,
-      "summary": "",
-      "updated_at": "2026-12-05T21:01:41.813396+00:00"
-    },
-    {
-      "id": 57674,
-      "title": "令和8年度地方財政審議会（12月3日）議事要旨",
-      "category": "policy",
-      "importance": 70,
-      "summary": "令和8年度地方財政審議会が12月3日に開催された。",
-      "updated_at": "2026-12-04T21:12:40.165727+00:00"
-    },
-    {
-      "id": 57611,
-      "title": "業績好調もトラブル多発のドコモ　12月の値上げ直前に非常事態",
-      "category": "industry",
-      "importance": 70,
-      "summary": "NTTドコモグループ、KDDI、ソフトバンクの2026年4～9月期連結決算が出そろい、3社とも増収増益だった。",
-      "updated_at": "2026-12-04T21:12:25.846002+00:00"
     }
   ]
 }
