@@ -1,0 +1,1106 @@
+
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>未来予測レポート | Daily Tech Trend</title>
+  <meta name="description" content="直近ニュースに基づくAI未来予測レポート。3つの時間軸と技術者・経営者・消費者の3視点で分析。">
+  <link rel="canonical" href="/daily-tech-trend/forecast/">
+  <link rel="alternate" type="application/rss+xml" title="Daily Tech Trend RSS" href="/daily-tech-trend/feed.xml">
+
+  <meta property="og:title" content="未来予測レポート | Daily Tech Trend">
+  <meta property="og:description" content="直近ニュースに基づくAI未来予測レポート。3つの時間軸と技術者・経営者・消費者の3視点で分析。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/daily-tech-trend/forecast/">
+  <meta property="og:site_name" content="Daily Tech Trend">
+  <meta property="og:locale" content="ja_JP">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="未来予測レポート | Daily Tech Trend">
+  <meta name="twitter:description" content="直近ニュースに基づくAI未来予測レポート。3つの時間軸と技術者・経営者・消費者の3視点で分析。">
+  <link rel="stylesheet" href="/daily-tech-trend/assets/css/common.css">
+  <style>
+    /* タブ */
+    .forecast-tabs{display:flex;gap:4px;margin:12px 0 0;flex-wrap:wrap}
+    .forecast-tabs button{padding:6px 14px;border:1px solid var(--border);border-radius:6px 6px 0 0;
+      background:var(--panel);cursor:pointer;font-size:.85rem;color:var(--text-sub);line-height:1.4}
+    .forecast-tabs button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+    /* パネル */
+    .forecast-panel{display:none;padding:16px;border:1px solid var(--border);border-radius:0 8px 8px 8px;
+      background:var(--panel);margin-bottom:20px;overflow-x:auto;word-wrap:break-word;overflow-wrap:break-word}
+    /* 予測カード */
+    .pred-card{background:var(--bg);border:1px solid var(--border);border-left:4px solid var(--border);
+      border-radius:10px;padding:14px 16px;margin-bottom:12px;transition:box-shadow .2s}
+    .pred-card:hover{box-shadow:0 2px 12px rgba(0,0,0,.06)}
+    .pred-card.highlight{border-left-color:#dc2626;background:linear-gradient(135deg,#fff,#fef2f2)}
+    .pred-card.mid{border-left-color:#d97706;background:linear-gradient(135deg,#fff,#fffbeb)}
+    .pred-card-header{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+    .pred-badge{display:inline-block;padding:3px 12px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.3px}
+    .pred-badge.impact-大{background:#dc2626;color:#fff}
+    .pred-badge.impact-中{background:#d97706;color:#fff}
+    .pred-badge.impact-小{background:#e0f2fe;color:#0284c7}
+    .pred-badge.conf-高{background:#16a34a;color:#fff}
+    .pred-badge.conf-中{background:#fef3c7;color:#92400e}
+    .pred-badge.conf-低{background:#f3f4f6;color:#6b7280}
+    .accuracy-badge{display:inline-block;background:#e0f2fe;color:#0369a1;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;margin-left:4px;vertical-align:middle}
+    .pred-card-title{font-weight:800;font-size:15px;margin-bottom:8px;line-height:1.5;color:var(--text-main)}
+    .highlight .pred-card-title{font-size:16px;color:#991b1b}
+    .pred-card-body{font-size:14px;line-height:1.7;color:var(--text-main)}
+    .pred-card-body p{margin:6px 0}
+    .pred-card-body ul,.pred-card-body ol{margin:6px 0;padding-left:20px}
+    .pred-card-body blockquote{border-left:3px solid var(--accent);margin:10px 0;padding:8px 14px;
+      background:rgba(0,0,0,.03);border-radius:0 6px 6px 0;font-size:13px;color:var(--text-sub)}
+    .forecast-panel.active{display:block}
+    .forecast-panel h2,.forecast-panel h3{margin-top:20px;margin-bottom:8px;font-size:1.05rem;font-weight:700;
+      color:var(--accent);border-bottom:2px solid var(--accent);padding-bottom:4px}
+    .forecast-panel h2:first-child,.forecast-panel h3:first-child{margin-top:0}
+    .forecast-panel p{line-height:1.7;margin:8px 0}
+    .forecast-panel ul,.forecast-panel ol{margin:8px 0;padding-left:20px;line-height:1.7}
+    .forecast-panel hr{border:none;border-top:1px solid var(--border);margin:16px 0}
+    .forecast-panel strong{color:var(--text-main)}
+    /* テーブル */
+    .forecast-panel table{border-collapse:collapse;width:100%;margin:8px 0;display:block;overflow-x:auto}
+    .forecast-panel th,.forecast-panel td{border:1px solid var(--border);padding:6px 10px;text-align:left;font-size:.85rem;white-space:normal}
+    .forecast-panel th{background:var(--panel)}
+    /* サマリー */
+    .exec-summary{background:linear-gradient(135deg,#1e3a5f,#1a365d);color:#fff;
+      border-radius:12px;padding:20px 24px;margin:16px 0;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+    .exec-summary h2{color:#fff;margin:0 0 12px;font-size:18px}
+    .exec-summary ol{margin:0;padding:0;list-style:none;counter-reset:ep}
+    .exec-summary li{counter-increment:ep;padding:12px 14px;margin-bottom:8px;
+      background:rgba(255,255,255,.1);border-radius:8px;border-left:3px solid #f59e0b;position:relative;padding-left:40px}
+    .exec-summary li::before{content:counter(ep);position:absolute;left:12px;top:12px;
+      width:22px;height:22px;background:#f59e0b;color:#1a365d;border-radius:50%;
+      font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+    .exec-summary li p{margin:2px 0;color:rgba(255,255,255,.92);line-height:1.6}
+    .exec-summary li strong{color:#fbbf24}
+    .exec-summary li em{color:rgba(255,255,255,.7);font-style:normal;font-size:13px}
+    .exec-summary hr{display:none}
+    /* 付録 */
+    details.appendix{margin:12px 0}
+    details.appendix summary{cursor:pointer;font-weight:600;color:var(--accent);padding:8px 0}
+    details.appendix .forecast-panel{border-radius:8px}
+    .no-report{text-align:center;color:var(--text-sub);padding:60px 20px}
+    /* 過去レポート */
+    .past-reports{margin-top:30px;border-top:1px solid var(--border);padding-top:16px}
+    .past-reports h3{margin:0 0 12px;font-size:1rem;font-weight:700;color:var(--text-main)}
+    .past-reports details.past-month{margin-bottom:8px;border:1px solid var(--border);
+      border-radius:8px;background:var(--panel)}
+    .past-reports details.past-month > summary{cursor:pointer;font-weight:600;color:var(--text-main);
+      padding:10px 14px;list-style:none;display:flex;align-items:center;gap:8px}
+    .past-reports details.past-month > summary::-webkit-details-marker{display:none}
+    .past-reports details.past-month > summary::before{content:"\25B6";display:inline-block;
+      font-size:.7em;color:var(--accent);transition:transform .15s}
+    .past-reports details.past-month[open] > summary::before{transform:rotate(90deg)}
+    .past-reports details.past-month > summary .month-count{margin-left:auto;font-size:.8rem;
+      font-weight:500;color:var(--text-sub)}
+    .past-reports ul{list-style:none;margin:0;padding:0 14px 12px;display:flex;flex-wrap:wrap;gap:8px}
+    .past-reports li a{display:inline-block;padding:4px 12px;border:1px solid var(--border);
+      border-radius:6px;font-size:.85rem;text-decoration:none;color:var(--text-main);background:var(--bg)}
+    .past-reports li a:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+    /* === モバイル (640px以下) === */
+    @media(max-width:640px){
+      .forecast-tabs{gap:3px}
+      .forecast-tabs button{padding:8px 14px;font-size:.85rem;min-height:44px}
+      .forecast-panel{padding:10px;border-radius:0 6px 6px 6px}
+      .forecast-panel table{font-size:.78rem}
+      .forecast-panel th,.forecast-panel td{padding:4px 6px}
+      .exec-summary{padding:14px 16px;border-radius:10px;margin:10px 0}
+      .exec-summary li{padding:10px 12px 10px 36px}
+      .exec-summary li::before{left:8px;top:10px;width:20px;height:20px;font-size:12px}
+      .exec-summary h2{font-size:16px}
+      details.appendix summary{font-size:.9rem;padding:6px 0}
+    }
+  </style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"未来予測レポート","description":"直近ニュースに基づくAI未来予測レポート。3つの時間軸と技術者・経営者・消費者の3視点で分析。","url":"/daily-tech-trend/forecast/","isPartOf":{"@type":"WebSite","name":"Daily Tech Trend","url":"/daily-tech-trend/"}}</script>
+</head>
+<body>
+  <h1>未来予測レポート</h1>
+  <div class="nav">
+    <a href="/daily-tech-trend/news/" class="">ニュース</a>
+    <a href="/daily-tech-trend/forecast/" class="active">未来予測</a>
+    <a href="/daily-tech-trend/forecast/hits/" class="">予想的中</a>
+    <a href="/daily-tech-trend/search.html" class="">🔍 検索</a>
+    <a href="/daily-tech-trend/ops/" class="">運用</a>
+    <a href="/daily-tech-trend/feed.xml" class="" title="RSSフィード">RSS</a>
+  </div>
+
+  <div class="summary-card" style="margin:16px 0">
+    <div class="summary-grid">
+      <div class="summary-item"><div class="k">Generated (JST)</div><div class="v">2026-12-18 06:25:38 JST</div></div>
+      <div class="summary-item"><div class="k">レポート日付</div><div class="v">2026-12-17</div></div>
+      
+      
+      <div class="summary-item"><div class="k">過去平均的中率</div><div class="v">40.5%</div></div>
+      
+    </div>
+  </div>
+
+  
+
+  <!-- エグゼクティブサマリー -->
+  <div class="exec-summary">
+    <h2 style="margin:0 0 8px">今週の最重要ポイント</h2>
+    <p>1. <strong>クラウドと産業IoTにおけるAI駆動の信頼性・コスト最適化</strong></p>
+<p><em>あなたへの影響:</em> AIによる障害予測と自動修復、コスト最適化サービスが普及することで、IT運用コストが削減され、システムの稼働率が向上します。</p>
+
+<p>2. <strong>エンタープライズワークフローと顧客サポートへのジェネレーティブAI統合</strong></p>
+<p><em>あなたへの影響:</em> Gemini LiveのSaaS化により、業務プロセスの自動化やチケット解決時間の短縮が実現し、顧客満足度と業務効率が向上します。</p>
+
+<p>3. <strong>ブロックチェーン・AIアクセラレータ・量子コンピューティングの横断的採用</strong></p>
+<p><em>あなたへの影響:</em> 金融・自動車・製造業でのブロックチェーン決済、AIアクセラレータ、量子コンピューティングの活用により、取引コストの削減や性能向上が期待できます。</p>
+
+<hr>
+  </div>
+
+  <!-- 未来予測（時間軸タブ） -->
+  <h2>未来予測</h2>
+  <div class="forecast-tabs" id="pred-tabs">
+    
+    <button onclick="switchTab('pred', '0')" class="active"
+            id="pred-tab-0">1週間後</button>
+    
+    <button onclick="switchTab('pred', '1')" class=""
+            id="pred-tab-1">1〜6ヶ月後</button>
+    
+    <button onclick="switchTab('pred', '2')" class=""
+            id="pred-tab-2">1年後</button>
+    
+  </div>
+  
+  <div class="forecast-panel active" id="pred-panel-0">
+    
+    
+    <div class="pred-card highlight">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-大">影響度: 大</span>
+        <span class="pred-badge conf-高">確信度: 高</span>
+      </div>
+      <div class="pred-card-title">Azure Storage SLAと10%割引を発表</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：MicrosoftはAzure Storageの信頼性向上のため、1週間以内に新SLAを発表し、影響を受けた顧客に対し10%割引を提供する。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: Azure障害後、Microsoftは顧客の信頼回復のために、SLAを改定し割引を即時実施した事例がある。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Gemini Live APIを開発者向けにリリース</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：GoogleはGemini Liveのアップデート後、1週間以内に開発者向けAPIを公開し、バックグラウンド処理を外部サービスへ統合できるようにする。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: Googleは機能拡張後にAPI公開を行い、開発者の採用を促進した実績がある。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Yodobashiに¥5,000万円の罰金とISO27001取得を義務付け 📊 [推定値あり]</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：個人情報流出後、1週間以内に個人情報保護委員会がYodobashiに¥5,000万円の罰金を科し、ISO27001の取得を義務付ける。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: 情報漏えい後、規制当局は罰金とセキュリティ認証を課す過去例がある。</blockquote>
+
+<blockquote>📊 推定値（ニュース原文での明示なし）: 5,000万</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-小">影響度: 小</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Sony Bankが統合アプリを発表</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：Sony Bankはウォレットアプリ統合計画を踏まえ、1週間以内に統合アプリの正式リリースを発表し、夏季にサービスを開始する。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: 企業は統合計画後、製品リリースを同時に発表するケースが多い。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-小">影響度: 小</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">RenesasとSharpがAIアクセラレータの共同開発を発表しました</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：RenesasはSharpの工場取得後、1週間以内にAI向けパワー半導体の共同開発プロジェクトを発表する。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: 買収後、企業は共同開発を発表し技術統合を進める傾向がある。</blockquote></div>
+    </div>
+    
+    
+  </div>
+  
+  <div class="forecast-panel " id="pred-panel-1">
+    
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Microsoft Azure、3か月で障害予測AIをリリース</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：Microsoftは2025年3月までにAzure Reliability AIをリリースし、顧客に障害予測と自動修復機能を提供します。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: Azure Storageの障害報告とAzure Cosmos DB AIアプリのトレンド、Microsoftの信頼性への注力により、予測AIが必要と判断された。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Google、Gemini Liveを企業向けSaaSへ拡張</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：Googleは2025年6月までにGemini LiveをGoogle Workspaceと統合した企業向けSaaSとして提供し、会話データを自動的に業務プロセスに連携させる。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: Gemini Liveのエージェント機能追加とGoogle CloudのSaaS拡張方針、企業向けAI需要増加を背景に、提供が見込まれる。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Renesas、自動車向けAIアクセラレータを5か…</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：Renesasは2025年5月までに自動車向けAIアクセラレータを共同開発し、車載AI処理性能を2倍にする。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: Sharp工場取得後のAI向けパワー半導体強化計画と自動車AI需要増を受け共同開発が進む。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-低">確信度: 低</span>
+      </div>
+      <div class="pred-card-title">Sony Bank、ブロックチェーン決済を4か月で導入</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：Sony Bankは2025年4月までにSony Payと連携したブロックチェーン決済機能を導入し、国内送金手数料を10%削減する。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: ウォレット統合計画と国内ブロックチェーン決済需要増によりSony Pay連携が実現される見込み。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-低">確信度: 低</span>
+      </div>
+      <div class="pred-card-title">NIST技術、日産自動車で採用し失敗率を6か月で10%低減</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：NISTが開発したレーザー合金ホイスティング技術を日本の自動車部品メーカーが2025年6月までに採用し、部品失敗率を10%低減する。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: NISTの合金ホイスティング研究と日本自動車部品メーカーの品質向上動向から採用が加速する。</blockquote></div>
+    </div>
+    
+    
+  </div>
+  
+  <div class="forecast-panel " id="pred-panel-2">
+    
+    
+    <div class="pred-card mid">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-大">影響度: 大</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">NIST、量子コンピューティングプラットフォームを…</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：2026年、NISTは量子コンピューティングプラットフォームを製造業向けに提供し、2000社以上が利用開始する見込み。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: NISTが量子技術センターを設立し、製造業の最適化ニーズを背景に量子計算サービスの商用化が進むと予測。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Azure、AI駆動クラウドコスト最適化サービスを提供</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：2026年、Microsoft AzureはAIを活用したクラウドコスト最適化サービスを正式リリースし、利用企業の平均コストを10%削減する見込みです。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: Azure Cosmos DBでAIアプリを構築する</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Gemini Live、エンタープライズ向け顧客サポートプラットフォームへ統合</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：2026年、GoogleはGemini Liveを企業向け顧客サポートプラットフォームに組み込み、平均チケット解決時間を30%短縮する予定です。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: Gemini Liveのバックグラウンド処理機能とGoogle Cloudのエンタープライズ向けAIサービス拡大の動向から、サポート業務への適用が予測される。</blockquote></div>
+    </div>
+    
+    <div class="pred-card">
+      <div class="pred-card-header">
+        <span class="pred-badge impact-中">影響度: 中</span>
+        <span class="pred-badge conf-中">確信度: 中</span>
+      </div>
+      <div class="pred-card-title">Azure、製造プラント向けAI駆動信頼性モニタリングツールをリリース</div>
+      <div class="pred-card-body"><ul>
+<li><strong>予測内容</strong>：2026年、Microsoft AzureはAzure IoTと連携したAI駆動の信頼性モニタリングツールをリリースし、工場の稼働率を15%向上させる予定。</li>
+</ul>
+
+<blockquote><strong>根拠</strong>: AzureのIoT統合とAIアプリ開発の動向、製造業の予防保全需要から、AIベースの稼働監視サービスの開発が期待される。</blockquote>
+
+
+<hr></div>
+    </div>
+    
+    
+  </div>
+  
+
+  <!-- 検証済み予測レポート -->
+  
+
+  <!-- 3視点分析（タブ） -->
+  <h2>3視点分析</h2>
+  <div class="forecast-tabs" id="persp-tabs">
+    
+    <button onclick="switchTab('persp', '0')" class="active"
+            id="persp-tab-0">技術者視点</button>
+    
+    <button onclick="switchTab('persp', '1')" class=""
+            id="persp-tab-1">経営者視点</button>
+    
+    <button onclick="switchTab('persp', '2')" class=""
+            id="persp-tab-2">消費者視点</button>
+    
+  </div>
+  
+  <div class="forecast-panel active" id="persp-panel-0">
+    <h3>注目すべきトレンド</h3>
+
+<p>1. <strong>APIオープン化とセキュリティ設計の重要性</strong> — APIがオープン化されることで、認証・認可、ペイロード検証、レートリミットなどのセキュリティ対策が必須になる。Gemini Live APIのリリース予測と合わせて、マイクロサービス間のセキュリティポリシー再設計が求められる。</p>
+
+<p>2. <strong>リアルタイムエージェント機能の統合</strong> — 音声認識と自然言語処理を統合したエージェントがリアルタイムタスク実行を可能にする。非同期処理やストリーミングAPI設計が必要になる。</p>
+
+<p>3. <strong>設備点検頻度・基準の見直し</strong> — 既存の点検基準が不十分と予測されるため、IoTセンサーとAIによる予知保全の導入がトレンドになる。Azure IoTとAI駆動モニタリングの予測と連動。</p>
+
+<p>4. <strong>構造強化と防災設備のデジタル化</strong> — 改修工事で建築構造の強化や最新防災設備が導入されるため、BIM（Building Information Modeling）とリアルタイム監視システムの統合が進む。</p>
+
+<p>5. <strong>低電力モードとメモリ電源供給の設計</strong> — スリープ時のCPU低電力化とメモリ電源継続設計は、組込みシステムやIoTデバイスの電源管理に影響を与える。</p>
+
+<p>6. <strong>可動部品の耐久性と設計</strong> — 立水栓向き変更機能の耐久性課題は、メカトロニクス設計とモーター制御アルゴリズムの見直しを促す。</p>
+
+<p>7. <strong>多目的利用のための柔軟性</strong> — 試合のない日を多目的利用するために、ハードウェアのモジュール化とソフトウェアのコンフィギュレーションが重要になる。</p>
+
+<h3>リスクと機会</h3>
+
+<ul>
+<li><strong>リスク</strong>: APIオープン化に伴う認証漏れや不正アクセス、エージェント統合でのレイテンシ増大、設備点検不足による予期せぬ故障、構造強化設計ミス、低電力モードでのデータ損失リスク、可動部品の摩耗・破損、柔軟性不足による運用混乱。</li>
+</ul>
+
+<ul>
+<li><strong>機会</strong>: APIオープン化でエコシステム拡大、エージェント統合で業務効率化、IoT＋AIによる予知保全で稼働率向上、BIM＋リアルタイム監視で建設コスト削減、低電力モードで省エネ、耐久性設計で製品寿命延長、モジュール化で迅速な機能追加。</li>
+</ul>
+
+<h3>推奨アクション</h3>
+
+<p>1. <strong>APIセキュリティフレームワークの導入</strong> — OAuth2, OpenID Connect, API Gateway, WAFを組み合わせ、認可・認証・レートリミットを統一的に管理する。</p>
+
+<p>2. <strong>リアルタイムエージェントアーキテクチャの設計</strong> — ストリーミングAPI（gRPC, WebSocket）と非同期キュー（Kafka, RabbitMQ）を組み合わせ、音声認識→NLP→タスク実行のパイプラインを構築する。</p>
+
+<p>3. <strong>IoTセンサーネットワークとAI予知保全の統合</strong> — Azure IoT HubとAzure Machine Learningを連携し、設備の状態をリアルタイムでモニタリングし、異常を検知したらアラートを発行する。</p>
+
+<p>4. <strong>BIMとリアルタイム監視の統合</strong> — BIMデータをクラウドに保管し、センサー情報とマージして構造強化計画を可視化。建設段階での設計ミスを検出。</p>
+
+<p>5. <strong>低電力モード設計ガイドラインの策定</strong> — CPUとメモリの電源管理に関する仕様書を作成し、組込み開発者へ周知。電源供給の継続設計を検証。</p>
+
+<p>6. <strong>耐久性テストとモーター制御アルゴリズムの最適化</strong> — 立水栓向き変更機能の可動部品に対し、負荷試験と摩耗テストを実施し、制御アルゴリズムを最適化。</p>
+
+<p>7. <strong>モジュール化設計とコンフィギュレーション管理</strong> — ハードウェアモジュールとソフトウェアコンフィギュレーションを分離し、試合のない日でも迅速に機能切替が可能なフレームワークを構築。</p>
+  </div>
+  
+  <div class="forecast-panel " id="persp-panel-1">
+    <h3>注目すべきトレンド</h3>
+
+<p>1. <strong>法規制対応と事業再編の加速</strong> — 事業再編や法規制への適応が不可欠となり、組織構造の見直しとコンプライアンス投資が増大する。</p>
+<p>2. <strong>デジタル収益モデルの拡張</strong> — 休館期間中のオンラインイベントや無料サービス提供により、収益源の多様化とユーザーベース拡大を狙う戦略が浮上。</p>
+<p>3. <strong>市場投入時期による競争優位性</strong> — 2026年11月の製品発売を競合と差別化するタイミング戦略が重要になる。</p>
+
+<h3>リスクと機会</h3>
+
+<ul>
+<li><strong>リスク</strong>: 法的リスクとブランドイメージへの悪影響が拡大し、訴訟コストや顧客離れを招く可能性。</li>
+<li><strong>機会</strong>: オンラインサービスや無料提供でユーザー基盤を拡大し、競合との差別化と長期的な顧客ロイヤルティを構築できる。</li>
+</ul>
+
+<h3>推奨アクション</h3>
+
+<p>1. <strong>コンプライアンス体制の強化</strong> — 法規制対応をスピードアップするため、専門チームを設置し、リスク評価と対策を迅速に実行。</p>
+<p>2. <strong>デジタル収益プラットフォームの構築</strong> — 休館期間中のオンラインイベントや無料サービスを統合したプラットフォームを開発し、収益多様化を図る。</p>
+<p>3. <strong>市場投入スケジュールの最適化</strong> — 2026年11月の発売を最大限に活かすため、製品開発・マーケティング計画を再調整し、競合優位性を確保。</p>
+  </div>
+  
+  <div class="forecast-panel " id="persp-panel-2">
+    <h3>注目すべきトレンド</h3>
+
+<p>1. <strong>サービス利用の柔軟化</strong> — 利用者はオープン化により、API連携や音声認識機能を活用したサービス利用が拡大し、日常生活の利便性が向上する。</p>
+<p>2. <strong>セキュリティ意識の高揚</strong> — オープンAPIや音声データの送受信が増えることで、個人情報漏洩や不正アクセスに対する警戒感が強まる。</p>
+<p>3. <strong>代替施設・オンラインコンテンツの活用</strong> — 再開業までの期間、利用者はオンラインサービスや他施設を利用する必要がある。</p>
+<p>4. <strong>省エネルギーと時間効率の向上</strong> — スリープ機能により、作業の中断を最小限に抑えつつ、エネルギー消費を削減できる。</p>
+<p>5. <strong>設置スペースの柔軟性</strong> — 蛇口の向きを変えられる機能により、住宅内の設置場所や使用感に柔軟性が生まれる。</p>
+
+<h3>リスクと機会</h3>
+
+<ul>
+<li><strong>リスク</strong>:</li>
+<li>オープンAPIや音声認識機能の拡張に伴い、個人情報が外部に漏洩する可能性が高まる。</li>
+<li>施設の再開業までの間に代替サービスを利用する際、追加費用やサービス品質の低下が発生する恐れがある。</li>
+<li>スリープ機能でのデータ保持や再起動処理に不具合が生じると、業務や生活の中断が増える。</li>
+</ul>
+
+<ul>
+<li><strong>機会</strong>:</li>
+<li>音声でタスクを依頼できることで、スマートホームや業務効率が向上し、生活の質が高まる。</li>
+<li>蛇口向き変更機能により、狭いスペースや特殊な設置環境でも利用しやすくなる。</li>
+<li>スリープモードにより、電力消費を抑えつつ作業を継続できるため、エネルギーコストの削減と時間効率の向上が期待できる。</li>
+</ul>
+
+<h3>推奨アクション</h3>
+
+<p>1. <strong>プライバシー設定の見直し</strong> — オープンAPIや音声認識機能を利用する際は、データ共有範囲やアクセス権限を最小限に設定し、定期的に見直す。</p>
+<p>2. <strong>代替サービスの事前準備</strong> — 再開業までの期間に備えて、オンラインコンテンツや他施設の利用計画を立て、必要に応じて料金プランを比較検討する。</p>
+<p>3. <strong>省エネルギー機能の活用</strong> — スリープモードや低電力設定を有効にし、電力消費を抑えるとともに、作業中断を最小限に抑える工夫を行う。</p>
+<p>4. <strong>設置環境の最適化</strong> — 蛇口向き変更機能を活かし、設置スペースや使用感を最大化するために、事前に設計図やレイアウトを確認する。</p>
+<p>5. <strong>定期的な機能テスト</strong> — 音声認識やスリープ機能の動作確認を定期的に行い、障害や不具合を早期発見・対処する体制を整える。</p>
+  </div>
+  
+
+  <!-- 付録 -->
+  
+  
+
+  <!-- 過去レポート一覧（月別折りたたみ） -->
+  
+  <div class="past-reports">
+    <h3>過去のレポート</h3>
+    
+    <details class="past-month" open>
+      <summary>2026年12月<span class="month-count">17件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-12-18/">2026-12-18</a></li>
+        
+        <li><a href="../2026-12-16/">2026-12-16</a></li>
+        
+        <li><a href="../2026-12-15/">2026-12-15</a></li>
+        
+        <li><a href="../2026-12-14/">2026-12-14</a></li>
+        
+        <li><a href="../2026-12-13/">2026-12-13</a></li>
+        
+        <li><a href="../2026-12-12/">2026-12-12</a></li>
+        
+        <li><a href="../2026-12-11/">2026-12-11</a></li>
+        
+        <li><a href="../2026-12-10/">2026-12-10</a></li>
+        
+        <li><a href="../2026-12-09/">2026-12-09</a></li>
+        
+        <li><a href="../2026-12-08/">2026-12-08</a></li>
+        
+        <li><a href="../2026-12-07/">2026-12-07</a></li>
+        
+        <li><a href="../2026-12-06/">2026-12-06</a></li>
+        
+        <li><a href="../2026-12-05/">2026-12-05</a></li>
+        
+        <li><a href="../2026-12-04/">2026-12-04</a></li>
+        
+        <li><a href="../2026-12-03/">2026-12-03</a></li>
+        
+        <li><a href="../2026-12-02/">2026-12-02</a></li>
+        
+        <li><a href="../2026-12-01/">2026-12-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年11月<span class="month-count">29件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-11-30/">2026-11-30</a></li>
+        
+        <li><a href="../2026-11-28/">2026-11-28</a></li>
+        
+        <li><a href="../2026-11-27/">2026-11-27</a></li>
+        
+        <li><a href="../2026-11-26/">2026-11-26</a></li>
+        
+        <li><a href="../2026-11-25/">2026-11-25</a></li>
+        
+        <li><a href="../2026-11-24/">2026-11-24</a></li>
+        
+        <li><a href="../2026-11-23/">2026-11-23</a></li>
+        
+        <li><a href="../2026-11-22/">2026-11-22</a></li>
+        
+        <li><a href="../2026-11-21/">2026-11-21</a></li>
+        
+        <li><a href="../2026-11-20/">2026-11-20</a></li>
+        
+        <li><a href="../2026-11-19/">2026-11-19</a></li>
+        
+        <li><a href="../2026-11-18/">2026-11-18</a></li>
+        
+        <li><a href="../2026-11-17/">2026-11-17</a></li>
+        
+        <li><a href="../2026-11-16/">2026-11-16</a></li>
+        
+        <li><a href="../2026-11-15/">2026-11-15</a></li>
+        
+        <li><a href="../2026-11-14/">2026-11-14</a></li>
+        
+        <li><a href="../2026-11-13/">2026-11-13</a></li>
+        
+        <li><a href="../2026-11-12/">2026-11-12</a></li>
+        
+        <li><a href="../2026-11-11/">2026-11-11</a></li>
+        
+        <li><a href="../2026-11-10/">2026-11-10</a></li>
+        
+        <li><a href="../2026-11-09/">2026-11-09</a></li>
+        
+        <li><a href="../2026-11-08/">2026-11-08</a></li>
+        
+        <li><a href="../2026-11-07/">2026-11-07</a></li>
+        
+        <li><a href="../2026-11-06/">2026-11-06</a></li>
+        
+        <li><a href="../2026-11-05/">2026-11-05</a></li>
+        
+        <li><a href="../2026-11-04/">2026-11-04</a></li>
+        
+        <li><a href="../2026-11-03/">2026-11-03</a></li>
+        
+        <li><a href="../2026-11-02/">2026-11-02</a></li>
+        
+        <li><a href="../2026-11-01/">2026-11-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年10月<span class="month-count">30件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-10-31/">2026-10-31</a></li>
+        
+        <li><a href="../2026-10-30/">2026-10-30</a></li>
+        
+        <li><a href="../2026-10-29/">2026-10-29</a></li>
+        
+        <li><a href="../2026-10-28/">2026-10-28</a></li>
+        
+        <li><a href="../2026-10-27/">2026-10-27</a></li>
+        
+        <li><a href="../2026-10-26/">2026-10-26</a></li>
+        
+        <li><a href="../2026-10-25/">2026-10-25</a></li>
+        
+        <li><a href="../2026-10-24/">2026-10-24</a></li>
+        
+        <li><a href="../2026-10-23/">2026-10-23</a></li>
+        
+        <li><a href="../2026-10-22/">2026-10-22</a></li>
+        
+        <li><a href="../2026-10-21/">2026-10-21</a></li>
+        
+        <li><a href="../2026-10-20/">2026-10-20</a></li>
+        
+        <li><a href="../2026-10-19/">2026-10-19</a></li>
+        
+        <li><a href="../2026-10-18/">2026-10-18</a></li>
+        
+        <li><a href="../2026-10-17/">2026-10-17</a></li>
+        
+        <li><a href="../2026-10-15/">2026-10-15</a></li>
+        
+        <li><a href="../2026-10-14/">2026-10-14</a></li>
+        
+        <li><a href="../2026-10-13/">2026-10-13</a></li>
+        
+        <li><a href="../2026-10-12/">2026-10-12</a></li>
+        
+        <li><a href="../2026-10-11/">2026-10-11</a></li>
+        
+        <li><a href="../2026-10-10/">2026-10-10</a></li>
+        
+        <li><a href="../2026-10-09/">2026-10-09</a></li>
+        
+        <li><a href="../2026-10-08/">2026-10-08</a></li>
+        
+        <li><a href="../2026-10-07/">2026-10-07</a></li>
+        
+        <li><a href="../2026-10-06/">2026-10-06</a></li>
+        
+        <li><a href="../2026-10-05/">2026-10-05</a></li>
+        
+        <li><a href="../2026-10-04/">2026-10-04</a></li>
+        
+        <li><a href="../2026-10-03/">2026-10-03</a></li>
+        
+        <li><a href="../2026-10-02/">2026-10-02</a></li>
+        
+        <li><a href="../2026-10-01/">2026-10-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年9月<span class="month-count">30件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-09-30/">2026-09-30</a></li>
+        
+        <li><a href="../2026-09-29/">2026-09-29</a></li>
+        
+        <li><a href="../2026-09-28/">2026-09-28</a></li>
+        
+        <li><a href="../2026-09-27/">2026-09-27</a></li>
+        
+        <li><a href="../2026-09-26/">2026-09-26</a></li>
+        
+        <li><a href="../2026-09-25/">2026-09-25</a></li>
+        
+        <li><a href="../2026-09-24/">2026-09-24</a></li>
+        
+        <li><a href="../2026-09-23/">2026-09-23</a></li>
+        
+        <li><a href="../2026-09-22/">2026-09-22</a></li>
+        
+        <li><a href="../2026-09-21/">2026-09-21</a></li>
+        
+        <li><a href="../2026-09-20/">2026-09-20</a></li>
+        
+        <li><a href="../2026-09-19/">2026-09-19</a></li>
+        
+        <li><a href="../2026-09-18/">2026-09-18</a></li>
+        
+        <li><a href="../2026-09-17/">2026-09-17</a></li>
+        
+        <li><a href="../2026-09-16/">2026-09-16</a></li>
+        
+        <li><a href="../2026-09-15/">2026-09-15</a></li>
+        
+        <li><a href="../2026-09-14/">2026-09-14</a></li>
+        
+        <li><a href="../2026-09-13/">2026-09-13</a></li>
+        
+        <li><a href="../2026-09-12/">2026-09-12</a></li>
+        
+        <li><a href="../2026-09-11/">2026-09-11</a></li>
+        
+        <li><a href="../2026-09-10/">2026-09-10</a></li>
+        
+        <li><a href="../2026-09-09/">2026-09-09</a></li>
+        
+        <li><a href="../2026-09-08/">2026-09-08</a></li>
+        
+        <li><a href="../2026-09-07/">2026-09-07</a></li>
+        
+        <li><a href="../2026-09-06/">2026-09-06</a></li>
+        
+        <li><a href="../2026-09-05/">2026-09-05</a></li>
+        
+        <li><a href="../2026-09-04/">2026-09-04</a></li>
+        
+        <li><a href="../2026-09-03/">2026-09-03</a></li>
+        
+        <li><a href="../2026-09-02/">2026-09-02</a></li>
+        
+        <li><a href="../2026-09-01/">2026-09-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年8月<span class="month-count">22件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-08-31/">2026-08-31</a></li>
+        
+        <li><a href="../2026-08-30/">2026-08-30</a></li>
+        
+        <li><a href="../2026-08-29/">2026-08-29</a></li>
+        
+        <li><a href="../2026-08-28/">2026-08-28</a></li>
+        
+        <li><a href="../2026-08-27/">2026-08-27</a></li>
+        
+        <li><a href="../2026-08-26/">2026-08-26</a></li>
+        
+        <li><a href="../2026-08-25/">2026-08-25</a></li>
+        
+        <li><a href="../2026-08-24/">2026-08-24</a></li>
+        
+        <li><a href="../2026-08-21/">2026-08-21</a></li>
+        
+        <li><a href="../2026-08-20/">2026-08-20</a></li>
+        
+        <li><a href="../2026-08-19/">2026-08-19</a></li>
+        
+        <li><a href="../2026-08-18/">2026-08-18</a></li>
+        
+        <li><a href="../2026-08-17/">2026-08-17</a></li>
+        
+        <li><a href="../2026-08-16/">2026-08-16</a></li>
+        
+        <li><a href="../2026-08-15/">2026-08-15</a></li>
+        
+        <li><a href="../2026-08-14/">2026-08-14</a></li>
+        
+        <li><a href="../2026-08-13/">2026-08-13</a></li>
+        
+        <li><a href="../2026-08-12/">2026-08-12</a></li>
+        
+        <li><a href="../2026-08-11/">2026-08-11</a></li>
+        
+        <li><a href="../2026-08-10/">2026-08-10</a></li>
+        
+        <li><a href="../2026-08-09/">2026-08-09</a></li>
+        
+        <li><a href="../2026-08-01/">2026-08-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年7月<span class="month-count">31件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-07-31/">2026-07-31</a></li>
+        
+        <li><a href="../2026-07-30/">2026-07-30</a></li>
+        
+        <li><a href="../2026-07-29/">2026-07-29</a></li>
+        
+        <li><a href="../2026-07-28/">2026-07-28</a></li>
+        
+        <li><a href="../2026-07-27/">2026-07-27</a></li>
+        
+        <li><a href="../2026-07-26/">2026-07-26</a></li>
+        
+        <li><a href="../2026-07-25/">2026-07-25</a></li>
+        
+        <li><a href="../2026-07-24/">2026-07-24</a></li>
+        
+        <li><a href="../2026-07-23/">2026-07-23</a></li>
+        
+        <li><a href="../2026-07-22/">2026-07-22</a></li>
+        
+        <li><a href="../2026-07-21/">2026-07-21</a></li>
+        
+        <li><a href="../2026-07-20/">2026-07-20</a></li>
+        
+        <li><a href="../2026-07-19/">2026-07-19</a></li>
+        
+        <li><a href="../2026-07-18/">2026-07-18</a></li>
+        
+        <li><a href="../2026-07-17/">2026-07-17</a></li>
+        
+        <li><a href="../2026-07-16/">2026-07-16</a></li>
+        
+        <li><a href="../2026-07-15/">2026-07-15</a></li>
+        
+        <li><a href="../2026-07-14/">2026-07-14</a></li>
+        
+        <li><a href="../2026-07-13/">2026-07-13</a></li>
+        
+        <li><a href="../2026-07-12/">2026-07-12</a></li>
+        
+        <li><a href="../2026-07-11/">2026-07-11</a></li>
+        
+        <li><a href="../2026-07-10/">2026-07-10</a></li>
+        
+        <li><a href="../2026-07-09/">2026-07-09</a></li>
+        
+        <li><a href="../2026-07-08/">2026-07-08</a></li>
+        
+        <li><a href="../2026-07-07/">2026-07-07</a></li>
+        
+        <li><a href="../2026-07-06/">2026-07-06</a></li>
+        
+        <li><a href="../2026-07-05/">2026-07-05</a></li>
+        
+        <li><a href="../2026-07-04/">2026-07-04</a></li>
+        
+        <li><a href="../2026-07-03/">2026-07-03</a></li>
+        
+        <li><a href="../2026-07-02/">2026-07-02</a></li>
+        
+        <li><a href="../2026-07-01/">2026-07-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年6月<span class="month-count">18件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-06-30/">2026-06-30</a></li>
+        
+        <li><a href="../2026-06-28/">2026-06-28</a></li>
+        
+        <li><a href="../2026-06-27/">2026-06-27</a></li>
+        
+        <li><a href="../2026-06-26/">2026-06-26</a></li>
+        
+        <li><a href="../2026-06-25/">2026-06-25</a></li>
+        
+        <li><a href="../2026-06-24/">2026-06-24</a></li>
+        
+        <li><a href="../2026-06-12/">2026-06-12</a></li>
+        
+        <li><a href="../2026-06-11/">2026-06-11</a></li>
+        
+        <li><a href="../2026-06-10/">2026-06-10</a></li>
+        
+        <li><a href="../2026-06-09/">2026-06-09</a></li>
+        
+        <li><a href="../2026-06-08/">2026-06-08</a></li>
+        
+        <li><a href="../2026-06-07/">2026-06-07</a></li>
+        
+        <li><a href="../2026-06-06/">2026-06-06</a></li>
+        
+        <li><a href="../2026-06-05/">2026-06-05</a></li>
+        
+        <li><a href="../2026-06-04/">2026-06-04</a></li>
+        
+        <li><a href="../2026-06-03/">2026-06-03</a></li>
+        
+        <li><a href="../2026-06-02/">2026-06-02</a></li>
+        
+        <li><a href="../2026-06-01/">2026-06-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年5月<span class="month-count">29件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-05-31/">2026-05-31</a></li>
+        
+        <li><a href="../2026-05-30/">2026-05-30</a></li>
+        
+        <li><a href="../2026-05-29/">2026-05-29</a></li>
+        
+        <li><a href="../2026-05-28/">2026-05-28</a></li>
+        
+        <li><a href="../2026-05-27/">2026-05-27</a></li>
+        
+        <li><a href="../2026-05-25/">2026-05-25</a></li>
+        
+        <li><a href="../2026-05-24/">2026-05-24</a></li>
+        
+        <li><a href="../2026-05-23/">2026-05-23</a></li>
+        
+        <li><a href="../2026-05-22/">2026-05-22</a></li>
+        
+        <li><a href="../2026-05-21/">2026-05-21</a></li>
+        
+        <li><a href="../2026-05-20/">2026-05-20</a></li>
+        
+        <li><a href="../2026-05-19/">2026-05-19</a></li>
+        
+        <li><a href="../2026-05-18/">2026-05-18</a></li>
+        
+        <li><a href="../2026-05-17/">2026-05-17</a></li>
+        
+        <li><a href="../2026-05-16/">2026-05-16</a></li>
+        
+        <li><a href="../2026-05-15/">2026-05-15</a></li>
+        
+        <li><a href="../2026-05-14/">2026-05-14</a></li>
+        
+        <li><a href="../2026-05-13/">2026-05-13</a></li>
+        
+        <li><a href="../2026-05-12/">2026-05-12</a></li>
+        
+        <li><a href="../2026-05-11/">2026-05-11</a></li>
+        
+        <li><a href="../2026-05-10/">2026-05-10</a></li>
+        
+        <li><a href="../2026-05-09/">2026-05-09</a></li>
+        
+        <li><a href="../2026-05-08/">2026-05-08</a></li>
+        
+        <li><a href="../2026-05-07/">2026-05-07</a></li>
+        
+        <li><a href="../2026-05-05/">2026-05-05</a></li>
+        
+        <li><a href="../2026-05-04/">2026-05-04</a></li>
+        
+        <li><a href="../2026-05-03/">2026-05-03</a></li>
+        
+        <li><a href="../2026-05-02/">2026-05-02</a></li>
+        
+        <li><a href="../2026-05-01/">2026-05-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年4月<span class="month-count">28件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-04-30/">2026-04-30</a></li>
+        
+        <li><a href="../2026-04-29/">2026-04-29</a></li>
+        
+        <li><a href="../2026-04-28/">2026-04-28</a></li>
+        
+        <li><a href="../2026-04-27/">2026-04-27</a></li>
+        
+        <li><a href="../2026-04-26/">2026-04-26</a></li>
+        
+        <li><a href="../2026-04-25/">2026-04-25</a></li>
+        
+        <li><a href="../2026-04-24/">2026-04-24</a></li>
+        
+        <li><a href="../2026-04-22/">2026-04-22</a></li>
+        
+        <li><a href="../2026-04-21/">2026-04-21</a></li>
+        
+        <li><a href="../2026-04-20/">2026-04-20</a></li>
+        
+        <li><a href="../2026-04-19/">2026-04-19</a></li>
+        
+        <li><a href="../2026-04-18/">2026-04-18</a></li>
+        
+        <li><a href="../2026-04-17/">2026-04-17</a></li>
+        
+        <li><a href="../2026-04-16/">2026-04-16</a></li>
+        
+        <li><a href="../2026-04-15/">2026-04-15</a></li>
+        
+        <li><a href="../2026-04-14/">2026-04-14</a></li>
+        
+        <li><a href="../2026-04-13/">2026-04-13</a></li>
+        
+        <li><a href="../2026-04-12/">2026-04-12</a></li>
+        
+        <li><a href="../2026-04-11/">2026-04-11</a></li>
+        
+        <li><a href="../2026-04-10/">2026-04-10</a></li>
+        
+        <li><a href="../2026-04-09/">2026-04-09</a></li>
+        
+        <li><a href="../2026-04-08/">2026-04-08</a></li>
+        
+        <li><a href="../2026-04-07/">2026-04-07</a></li>
+        
+        <li><a href="../2026-04-06/">2026-04-06</a></li>
+        
+        <li><a href="../2026-04-05/">2026-04-05</a></li>
+        
+        <li><a href="../2026-04-04/">2026-04-04</a></li>
+        
+        <li><a href="../2026-04-02/">2026-04-02</a></li>
+        
+        <li><a href="../2026-04-01/">2026-04-01</a></li>
+        
+      </ul>
+    </details>
+    
+    <details class="past-month">
+      <summary>2026年3月<span class="month-count">4件</span></summary>
+      <ul>
+        
+        <li><a href="../2026-03-31/">2026-03-31</a></li>
+        
+        <li><a href="../2026-03-30/">2026-03-30</a></li>
+        
+        <li><a href="../2026-03-29/">2026-03-29</a></li>
+        
+        <li><a href="../2026-03-28/">2026-03-28</a></li>
+        
+      </ul>
+    </details>
+    
+  </div>
+  
+
+  
+
+  <script src="/daily-tech-trend/assets/js/common.js" defer></script>
+  <script>
+    // タブ状態は URL クエリで共有可能にする:
+    //   ?pred=1  → 予測タブ の 2番目 (0-indexed)
+    //   ?persp=engineer|manager|consumer → 3視点タブ
+    //   ?persp=0|1|2 も互換扱い
+    var PERSP_NAMES = ['engineer','manager','consumer'];
+    var PERSP_LABELS = ['技術者','経営者','消費者'];
+
+    function switchTab(group, idx, opts) {
+      idx = parseInt(idx, 10);
+      document.querySelectorAll('#' + group + '-tabs button').forEach(function(b, i) {
+        b.classList.toggle('active', i == idx);
+      });
+      document.querySelectorAll('[id^="' + group + '-panel-"]').forEach(function(p, i) {
+        p.classList.toggle('active', i == idx);
+      });
+      // URL 同期（history.replaceState で余分な履歴を残さない）
+      if (!opts || opts.updateUrl !== false) {
+        try {
+          var url = new URL(window.location.href);
+          var val = idx;
+          if (group === 'persp' && PERSP_NAMES[idx]) val = PERSP_NAMES[idx];
+          url.searchParams.set(group, val);
+          window.history.replaceState(null, '', url.toString());
+        } catch (e) { /* noop */ }
+      }
+    }
+
+    function _initTabFromUrl(group) {
+      try {
+        var url = new URL(window.location.href);
+        var v = url.searchParams.get(group);
+        if (v === null) return;
+        var idx = parseInt(v, 10);
+        if (group === 'persp' && isNaN(idx)) {
+          idx = PERSP_NAMES.indexOf(v);
+          if (idx < 0) idx = PERSP_LABELS.indexOf(v);
+        }
+        if (!isNaN(idx) && idx >= 0) switchTab(group, idx, {updateUrl: false});
+      } catch (e) { /* noop */ }
+    }
+
+    document.addEventListener('DOMContentLoaded', function(){
+      if (window.DTTCommon) window.DTTCommon.setupCommon('forecast');
+      _initTabFromUrl('pred');
+      _initTabFromUrl('persp');
+    });
+  </script>
+</body>
+</html>
